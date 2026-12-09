@@ -1,0 +1,77 @@
+body {
+    margin: 0;
+    background-color: #0f1117;
+    color: #e6e8ef;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+.nav {
+    background-color: #181b25;
+    padding: 20px;
+    text-align: center;
+}
+
+.nav a {
+    color: #e6e8ef;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+
+.nav a:hover {
+    color: #8b7cf6;
+}
+
+hr {
+    display: none;
+}
+
+.title,
+h2,
+p,
+.infos,
+.project,
+.competences,
+.contact {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title {
+    margin-top: 50px;
+    color: #8b7cf6;
+    font-size: 45px;
+}
+
+h2 {
+    margin-top: 40px;
+    color: #8b7cf6;
+}
+
+a {
+    color: #b4a9ff;
+}
+
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    background-color: #181b25;
+    color: #9aa0b4;
+}
+
+.infos li {
+    margin-bottom: 10px;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 30px;
+    background-color: #8b7cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
