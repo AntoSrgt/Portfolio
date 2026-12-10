@@ -75,3 +75,12 @@ footer {
     text-decoration: none;
     border-radius: 8px;
 }
+
+@media screen and (max-width: 900px) {
+    .infos, .title, .description, h2 {
+        padding-left: 20px;
+    }
+    .button {
+        margin-left: 35px;
+    }
+}

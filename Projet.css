@@ -63,6 +63,12 @@ footer {
 }
 
 .project img {
-    width: 100%;
+    width: 50%;
     border-radius: 8px;
+}
+
+@media screen and (max-width: 900px) {
+    .project, .title {
+        padding-left: 20px;
+    }
 }
