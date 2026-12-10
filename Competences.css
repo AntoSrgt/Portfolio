@@ -71,3 +71,9 @@ footer {
 .competences dd {
     margin-left: 0;
 }
+
+@media screen and (max-width: 900px) {
+    .competences, .title {
+        padding-left: 20px;
+    }
+}
